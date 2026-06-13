@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<!-- ROBIX.AI Creative Operating System -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ROBIX.AI | Creative Operating System for Creators</title>
+    <meta name="description" content="ROBIX.AI is a premium creative operating system for poster editing, GFX branding, thumbnails, AI visual systems, and aura websites.">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="loader is-hidden" id="loader" aria-label="Loading ROBIX.AI">
+      <div class="loader-mark">ROBIX.AI</div>
+      <div class="loader-status" id="loaderStatus">100%</div>
+      <div class="loader-line"><span id="loaderBar" style="width: 100%;"></span></div>
+      <p>Loading Aura System...</p>
+    </div>
+
+    <canvas id="webglScene" aria-hidden="true" width="1920" height="970" style="width: 1536px; height: 776px;"></canvas>
+    <canvas id="sparkScene" aria-hidden="true" width="1920" height="970" style="width: 1536px; height: 776px;"></canvas>
+    <div class="cursor-aura" id="cursorAura" aria-hidden="true" style="left: 1449.6px; top: 0.200005px; opacity: 0;"></div>
+    <div class="aura-wash" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="site-header" data-elevate="">
+        <a class="brand magnetic" href="#top" aria-label="ROBIX.AI home">
+          <span class="brand-orbit"></span>
+          <span class="brand-text">ROBIX.AI</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#why">Why</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#tools">AI Tools</a>
+          <a href="#payment">Payment</a>
+        </nav>
+        <a class="header-cta magnetic" href="#order">Start Project</a>
+      </header>
+
+      <main id="top">
+        <section class="hero section-band">
+          <div class="hero-copy reveal is-visible">
+            <p class="eyebrow">ROBIX Command Center</p>
+            <h1 class="chrome-title">
+              <span>ROBIX.AI</span>
+              <em>Digital Creative Operating System</em>
+            </h1>
+            <p class="hero-lede">
+              Premium GFX, poster edits, thumbnails, AI visual systems, and aura websites for creators who want visuals
+              that feel cinematic, expensive, and impossible to ignore.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-btn magnetic" href="#order">Launch Project</a>
+              <a class="ghost-btn magnetic" href="#portfolio">View Portfolio</a>
+            </div>
+            <div class="proof-grid" aria-label="ROBIX.AI social proof">
+              <span><strong data-count="128" class="is-visible">128</strong> Projects</span>
+              <span><strong data-count="54" class="is-visible">54</strong> Clients</span>
+              <span><strong data-count="4" class="is-visible">4</strong>M+ Views</span>
+              <span><strong>4.9</strong> Rating</span>
+            </div>
+          </div>
+
+          <div class="command-panel reveal is-visible" data-tilt="" style="">
+            <div class="holo-logo" aria-hidden="true">
+              <span>ROBIX.AI</span>
+              <i></i>
+              <b></b>
+            </div>
+            <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop" alt="ROBIX.AI purple-blue cinematic command center preview">
+            <div class="dashboard-widget live">
+              <span>Status</span>
+              <strong>Online</strong>
+            </div>
+            <div class="dashboard-widget projects">
+              <span>Projects</span>
+              <strong>128</strong>
+            </div>
+            <div class="dashboard-widget clients">
+              <span>Clients</span>
+              <strong>54</strong>
+            </div>
+            <div class="dashboard-widget rating">
+              <span>Rating</span>
+              <strong>4.9</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="marquee" aria-label="ROBIX.AI visual direction">
+          <span>Creative operating system</span>
+          <span>Ultra gloss chrome</span>
+          <span>Electric purple-blue aura</span>
+          <span>GTA V thumbnails</span>
+          <span>AI visual systems</span>
+          <span>Motion-ready GFX</span>
+          <span>Glassmorphism web design</span>
+        </section>
+
+        <section id="why" class="section why-section">
+          <div class="section-heading reveal is-visible">
+            <p class="eyebrow">Why ROBIX.AI</p>
+            <h2>A design studio interface built like a futuristic product.</h2>
+            <p>
+              ROBIX.AI is positioned as a premium creative agency plus AI platform: strategy, GFX, web, branding, and
+              creator tools in one electric purple-blue system.
+            </p>
+          </div>
+          <div class="why-grid">
+            <article class="glass-card reveal is-visible" data-tilt="">
+              <span>01</span>
+              <h3>Poster Design</h3>
+              <p>Cinematic edits with glow, texture, depth, and social-ready composition.</p>
+            </article>
+            <article class="glass-card reveal is-visible" data-tilt="">
+              <span>02</span>
+              <h3>GFX Branding</h3>
+              <p>Creator identity systems, banners, overlays, channel graphics, and launch visuals.</p>
+            </article>
+            <article class="glass-card reveal is-visible" data-tilt="">
+              <span>03</span>
+              <h3>Web Design</h3>
+              <p>Aura websites with glass UI, dashboard sections, and conversion-focused project flows.</p>
+            </article>
+            <article class="glass-card reveal is-visible" data-tilt="">
+              <span>04</span>
+              <h3>AI Visual Systems</h3>
+              <p>Prompts, concepts, content tools, design briefs, and brand direction for faster creation.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="services" class="section services-section">
+          <div class="section-heading compact reveal is-visible">
+            <p class="eyebrow">Premium services</p>
+            <h2>Everything a creator brand needs to look elite.</h2>
+          </div>
+          <div class="service-cloud">
+            <span>Poster Editing</span>
+            <span>GFX Aura Packs</span>
+            <span>GTA V Thumbnails</span>
+            <span>YouTube Branding</span>
+            <span>Website Design</span>
+            <span>AI Visual Systems</span>
+            <span>Stream Overlays</span>
+            <span>Motion Graphics</span>
+          </div>
+        </section>
+
+        <section id="portfolio" class="section portfolio-section">
+          <div class="section-heading reveal is-visible">
+            <p class="eyebrow">Interactive portfolio</p>
+            <h2>Featured projects with hover VFX, filters, and before/after proof.</h2>
+            <p>
+              The layout feels more like Behance plus a live creative dashboard: large feature piece, smaller project
+              cards, video-style previews, and category controls.
+            </p>
+          </div>
+
+          <div class="filter-row" aria-label="Portfolio filters">
+            <button class="filter is-active" data-filter="all" type="button">All</button>
+            <button class="filter" data-filter="poster" type="button">Posters</button>
+            <button class="filter" data-filter="gfx" type="button">GFX</button>
+            <button class="filter" data-filter="thumb" type="button">Thumbnails</button>
+            <button class="filter" data-filter="web" type="button">Web</button>
+          </div>
+
+          <div class="portfolio-mosaic">
+            <article class="project-card featured reveal is-visible" data-kind="web" data-tilt="">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop" alt="ROBIX.AI command center featured project">
+              <div class="video-badge">Live Preview</div>
+              <div class="project-meta">
+                <span>Featured Project</span>
+                <h3>ROBIX Command Center</h3>
+              </div>
+            </article>
+            <article class="project-card reveal is-visible" data-kind="thumb" data-tilt="">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=400&fit=crop" alt="GTA thumbnail project preview">
+              <div class="video-badge">Hover VFX</div>
+              <div class="project-meta"><span>Project 01</span><h3>GTA V Thumbnail System</h3></div>
+            </article>
+            <article class="project-card reveal is-visible" data-kind="gfx" data-tilt="">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=400&fit=crop" alt="GFX artwork gallery preview">
+              <div class="video-badge">Motion Mock</div>
+              <div class="project-meta"><span>Project 02</span><h3>GFX Artwork Gallery</h3></div>
+            </article>
+            <article class="project-card reveal is-visible" data-kind="poster" data-tilt="">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=400&fit=crop" alt="Poster edit preview">
+              <div class="video-badge">Before / After</div>
+              <div class="project-meta"><span>Project 03</span><h3>Cinematic Poster Drop</h3></div>
+            </article>
+            <article class="project-card reveal is-visible" data-kind="poster" data-tilt="">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=400&fit=crop" alt="AI poster interface preview">
+              <div class="video-badge">AI Visual</div>
+              <div class="project-meta"><span>Project 04</span><h3>AI Aura Campaign</h3></div>
+            </article>
+          </div>
+
+          <div class="before-after reveal is-visible">
+            <div>
+              <p class="eyebrow">Before / After slider</p>
+              <h3>Drag the aura intensity.</h3>
+              <p>Show how ROBIX transforms raw ideas into final poster energy with color, glow, depth, and polish.</p>
+            </div>
+            <div class="comparison" id="comparison" style="--split: 55%;">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop" alt="Before and after preview">
+              <div class="comparison-after" id="comparisonAfter" style="width: 55%;"></div>
+              <input id="compareRange" type="range" min="8" max="92" value="55" aria-label="Before after reveal">
+              <span class="before-label">Before</span>
+              <span class="after-label">After</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section process-section">
+          <div class="section-heading compact reveal is-visible">
+            <p class="eyebrow">Process</p>
+            <h2>Simple, sharp, and built for fast creator launches.</h2>
+          </div>
+          <div class="process-grid">
+            <article class="glass-card reveal is-visible" data-tilt=""><span>01</span><h3>Brief</h3><p>Goal, audience, style references, platform size, and deadline.</p></article>
+            <article class="glass-card reveal is-visible" data-tilt="" style=""><span>02</span><h3>Concept</h3><p>Direction, composition, visual hook, colors, and premium treatment.</p></article>
+            <article class="glass-card reveal is-visible" data-tilt="" style=""><span>03</span><h3>Design</h3><p>Poster/GFX build with lighting, effects, chrome details, and export checks.</p></article>
+            <article class="glass-card reveal is-visible" data-tilt=""><span>04</span><h3>Delivery</h3><p>Final files for YouTube, Instagram, Pinterest, web, or print use.</p></article>
+          </div>
+        </section>
+
+        <section class="section reviews-section">
+          <div class="section-heading compact reveal is-visible">
+            <p class="eyebrow">Client reviews</p>
+            <h2>Social proof for a premium creative studio.</h2>
+          </div>
+          <div class="review-slider reveal is-visible" id="reviewSlider">
+            <article class="review-card">
+              <strong>★★★★★</strong>
+              <p>"The poster quality was insane. Looked like a movie poster."</p>
+              <span>— Aryan Gaming</span>
+            </article>
+            <article class="review-card">
+              <strong>★★★★★</strong>
+              <p>"Best thumbnail designer I've worked with."</p>
+              <span>— Creator Hub</span>
+            </article>
+            <article class="review-card is-active">
+              <strong>★★★★★</strong>
+              <p>"ROBIX transformed my whole brand identity."</p>
+              <span>— YouTube Client</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section pricing-section">
+          <div class="section-heading compact reveal is-visible">
+            <p class="eyebrow">Pricing</p>
+            <h2>Choose the system that matches your launch.</h2>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card reveal is-visible" data-tilt="" style="">
+              <span>Starter</span>
+              <h3>1 Poster</h3>
+              <p>HD export, premium effects, 24-48h delivery.</p>
+              <a class="ghost-btn magnetic" href="#order">Start</a>
+            </article>
+            <article class="price-card featured reveal is-visible" data-tilt="" style="">
+              <span>Creator Pack</span>
+              <h3>3 Posters</h3>
+              <p>Social media crops, aura effects, thumbnails, brand matching.</p>
+              <a class="primary-btn magnetic" href="#order">Most Popular</a>
+            </article>
+            <article class="price-card reveal is-visible" data-tilt="" style="">
+              <span>Elite ROBIX System</span>
+              <h3>Website + Brand</h3>
+              <p>Website, posters, thumbnails, brand kit, and priority support.</p>
+              <a class="ghost-btn magnetic" href="#order">Go Elite</a>
+            </article>
+          </div>
+        </section>
+
+        <section id="tools" class="section tools-section">
+          <div class="section-heading reveal is-visible">
+            <p class="eyebrow">ROBIX AI tools</p>
+            <h2>Free tools that make the website feel like a real platform.</h2>
+            <p>Generate useful starter ideas for thumbnails, posters, bios, channel names, brand colors, and design briefs.</p>
+          </div>
+          <div class="tool-grid">
+            <button class="tool-card reveal is-visible" data-tool="Thumbnail Title Generator" type="button">Thumbnail Title Generator</button>
+            <button class="tool-card reveal is-visible" data-tool="Poster Prompt Generator" type="button">Poster Prompt Generator</button>
+            <button class="tool-card reveal is-visible" data-tool="YouTube Bio Generator" type="button">YouTube Bio Generator</button>
+            <button class="tool-card reveal is-visible" data-tool="Channel Name Generator" type="button">Channel Name Generator</button>
+            <button class="tool-card reveal is-visible" data-tool="Brand Color Generator" type="button">Brand Color Generator</button>
+            <button class="tool-card reveal is-visible" data-tool="AI Design Brief Builder" type="button">AI Design Brief Builder</button>
+          </div>
+          <output class="tool-output reveal is-visible" id="toolOutput">Choose a ROBIX AI tool to generate a starter concept.</output>
+        </section>
+
+        <section id="payment" class="section payment-section">
+          <div class="section-heading compact reveal is-visible">
+            <p class="eyebrow">Payment</p>
+            <h2>Pay, upload screenshot, and send project details.</h2>
+          </div>
+          <div class="payment-layout">
+            <div class="payment-card reveal is-visible">
+              <span>Accepted</span>
+              <div class="pay-methods">
+                <strong>UPI</strong>
+                <strong>Google Pay</strong>
+                <strong>PhonePe</strong>
+                <strong>Paytm</strong>
+                <strong>Razorpay</strong>
+              </div>
+              <p>UPI ID: <b>your-upi@bank</b></p>
+            </div>
+            <form class="brief-form reveal is-visible" id="order">
+              <label>Name<input type="text" placeholder="Your name"></label>
+              <label>Instagram<input type="text" placeholder="@username"></label>
+              <label>Upload Screenshot<input type="file"></label>
+              <label>Project Details<textarea rows="4" placeholder="Tell me what to design..."></textarea></label>
+              <a class="primary-btn full magnetic" href="https://wa.me/919302750843" target="_blank" rel="noreferrer">Send on WhatsApp</a>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <button class="assistant-toggle magnetic" id="assistantToggle" type="button" aria-label="Open ROBIX AI assistant">AI</button>
+      <aside class="assistant-panel" id="assistantPanel" aria-label="ROBIX AI assistant">
+        <div class="assistant-head">
+          <strong>ROBIX Assistant</strong>
+          <button id="assistantClose" type="button" aria-label="Close assistant">Close</button>
+        </div>
+        <p>Generate a thumbnail brief, poster prompt, brand concept, or website layout.</p>
+        <div class="assistant-prompts">
+          <button type="button">Generate Thumbnail Brief</button>
+          <button type="button">Generate Poster Prompt</button>
+          <button type="button">Generate Brand Concept</button>
+          <button type="button">Generate Website Layout</button>
+        </div>
+      </aside>
+
+      <div class="floating-actions" aria-label="Contact actions">
+        <a class="magnetic" href="https://wa.me/919302750843" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a class="magnetic" href="https://instagram.com/robixart.ai" target="_blank" rel="noreferrer">Instagram</a>
+      </div>
+
+      <footer class="site-footer">
+        <p>ROBIX.AI</p>
+        <p>Premium GFX • AI Visual Systems • Aura Websites</p>
+        <p>WhatsApp: +91 93027 50843<br>Instagram: @robixart.ai</p>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
